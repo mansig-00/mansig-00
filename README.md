@@ -7,13 +7,13 @@
 # Table of Contents   
 
 ### Projects:
-   1)[Credit-Risk Portfolio Analysis](https://github.com/mansig-00/Credit-Portfolio-Risk-analysis)
 
-   2)[Amazon Retail Sales And Customer Analysis](https://github.com/mansig-00/Retails-Sales-Analysis/tree/main)
-   
+   1) [Intelligent meeting Assistant- Momeet](https://github.com/mansig-00/momeet)
+   2) [IPO Risk Analyzzer](https://github.com/mansig-00/ipo-risk-analyzer)
    3)[Algotrading Bot](https://github.com/mansig-00/AlgoTrading-Bot)
-   
-   4)[Currency Exchange](https://github.com/mansig-00/Currency-Exchange)
+   4)[Credit-Risk Portfolio Analysis](https://github.com/mansig-00/Credit-Portfolio-Risk-analysis)
+   5)[Amazon Retail Sales And Customer Analysis](https://github.com/mansig-00/Retails-Sales-Analysis/tree/main)
+   6)[Currency Exchange](https://github.com/mansig-00/Currency-Exchange)
 
    
 ## Tech Stack
@@ -25,10 +25,15 @@
  
 # 📌 Featured Projects:
 
+# Intelligent Meeting Assistant- momeet
+## RAG, LLMs, fine tuning, sppech to text
+A chatbot that answers questions related to the meeting, tasks assigned in the meeting, also providing it's transcript along with timestamps 
+it can answer any ques related to the meeting, for e.g. - "what tasks were assigned to Rahul?" it will search for the context from the transcript and then answer,
+
+#IPO Risk Analyzer
 
 # Credit-Risk Portfolio Analysis
 ## Pandas, Numpy, matplot, seaborn, scikit, Machine learning model- classification- XGB, Random forest, recall, precision, Power Bi, Excel, MySQL
-
 
 ## Key findings
 ### Check it out: https://github.com/mansig-00/Credit-Portfolio-Risk-analysis
