@@ -1,7 +1,6 @@
 ## 👋 Hi, I’m Mansi 
-   I am doing my Bachelors in Information Technology (2023–2027), i am passionate about finding the story hidden in messy data and playing around data. I build machine learning models and end-to-end analytics projects — from cleaning raw, real-world data to 
-   Machine learning models, dashboards, and reports that someone could actually use to make a decision.
-
+   I am doing my Bachelors in Information Technology (2023–2027)
+   Here are some of the projects i worked on:
 
 
 # Table of Contents   
