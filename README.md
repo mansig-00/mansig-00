@@ -76,9 +76,7 @@ and for it's final Project i made a basic Currency converter which uses API from
 Check it out: https://github.com/mansig-00/Currency-Exchange
 
 
-# 🌱 Currently
-## Freelancing & Preparing for graduate-level Data Analyst roles — always open to freelance data projects, internships, or a conversation about data!
-
+# 🌱 Currently learning 
 <!---
 mansig-00/mansig-00 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
